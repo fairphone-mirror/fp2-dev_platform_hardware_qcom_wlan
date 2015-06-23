@@ -21,5 +21,7 @@ LOCAL_SHARED_LIBRARIES += libmdmdetect
 endif #TARGET_USES_QCOM_WCNSS_QMI
 LOCAL_MODULE_TAGS := optional
 LOCAL_CFLAGS += -Wall
+ifneq ($(PROPRIETARY_BLOBS_EXIST),true)
 include $(BUILD_EXECUTABLE)
+endif
 endif
